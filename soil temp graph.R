@@ -36,6 +36,13 @@ graph_chlorophyll_content <- ggplot(soil_temp_clean_math, aes(y= mean_value, x=W
   geom_point(size = 4)+
   geom_line(linewidth=1)+
   theme_minimal()+
+  theme(
+    legend.position = c(0.98, 0.995),   # x=85% largeur, y=90% hauteur
+    legend.justification = c("right", "top"),
+    legend.background = element_rect(fill = alpha("white", 0.7), colour = NA),
+    legend.title = element_text(size = 11),
+    legend.text = element_text(size = 10)
+  )+
   labs(x = "Time", y = "Chlorophyll content (μmol m^-2)")
 
 print(graph_chlorophyll_content)
