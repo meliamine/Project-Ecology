@@ -43,6 +43,7 @@ graph_chlorophyll_content <- ggplot(soil_temp_clean_math, aes(y= mean_value, x=W
     legend.title = element_text(size = 11),
     legend.text = element_text(size = 10)
   )+
+  scale_color_manual(values = c("Control"= "darkgreen", "Treatment"= "chocolate"))+
   labs(x = "Time", y = "Chlorophyll content (μmol m^-2)")
 
 print(graph_chlorophyll_content)
